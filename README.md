@@ -1,6 +1,6 @@
 # Knowledge Freshness
 
-Knowledge Freshness is an early-stage learning app scaffold for reviewing ideas after you study them. The project is being built in small tasks; the current version provides the application shell and starter pages for Today, Library, Import, Analytics, and Settings. Data entry, review scheduling, and analytics are not implemented yet.
+Knowledge Freshness is a web app designed to help you retain what you learn. It focuses on organizing study material and building a regular review habit so important ideas are easier to remember over time.
 
 ## Technology
 
