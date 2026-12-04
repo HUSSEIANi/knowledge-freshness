@@ -1,0 +1,2 @@
+import { SectionPage } from "@/components/section-page";
+export default function AnalyticsPage() { return <SectionPage eyebrow="SEE YOUR PROGRESS" title="Analytics" description="Understand what you remember and what deserves another look." symbol="▥" nextStep="Freshness, practice activity, and upcoming workload charts will appear once you start practicing." />; }

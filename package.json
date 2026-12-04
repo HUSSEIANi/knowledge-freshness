@@ -1,0 +1,47 @@
+{
+  "name": "knowledge-freshness-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "prisma generate && next build",
+    "start": "next start --hostname 0.0.0.0",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write src/**/*.{ts,tsx,css} *.{ts,tsx,json,md,yml,yaml}",
+    "format:check": "prettier --check src/**/*.{ts,tsx,css} *.{ts,tsx,json,md,yml,yaml}",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:status": "prisma migrate status",
+    "db:migrate:dev": "prisma migrate dev",
+    "check": "prisma generate && npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "@better-auth/prisma-adapter": "1",
+    "@prisma/adapter-pg": "7",
+    "@prisma/client": "7",
+    "better-auth": "1",
+    "dotenv": "17",
+    "next": "16.5.0",
+    "pg": "8",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@jridgewell/sourcemap-codec": "^1.5.5",
+    "@next/swc-wasm-nodejs": "^16.5.0",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "9",
+    "eslint-config-next": "16.5.0",
+    "prettier": "^3.6.2",
+    "prisma": "7",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^3.2.4",
+    "zod": "^4.6.7"
+  }
+}

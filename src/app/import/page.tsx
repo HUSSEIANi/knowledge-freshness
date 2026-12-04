@@ -1,0 +1,2 @@
+import { SectionPage } from "@/components/section-page";
+export default function ImportPage() { return <SectionPage eyebrow="BRING YOUR NOTES" title="Import" description="Turn existing Markdown notes into a reviewable knowledge library." symbol="↥" nextStep="Markdown upload and AI-assisted previews arrive in a later milestone. You will approve every import." />; }

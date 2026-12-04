@@ -1,0 +1,2 @@
+import { SectionPage } from "@/components/section-page";
+export default function SettingsPage() { return <SectionPage eyebrow="MAKE IT YOURS" title="Settings" description="Choose how your knowledge space works for you." symbol="⚙" nextStep="Timezone, focus topics, and assessment preferences will be configurable as those features are added." />; }

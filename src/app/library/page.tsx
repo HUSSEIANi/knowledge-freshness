@@ -1,0 +1,2 @@
+import { SectionPage } from "@/components/section-page";
+export default function LibraryPage() { return <SectionPage eyebrow="YOUR KNOWLEDGE" title="Library" description="Every idea you want to keep, organized in one place." symbol="▤" nextStep="Topics, notes, examples, and practice items will live here once the library is built." />; }
